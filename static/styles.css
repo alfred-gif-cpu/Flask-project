@@ -1,0 +1,55 @@
+/* General body styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa; /* Light gray background */
+}
+
+/* Content wrapper */
+.content {
+    margin-top: 30px;
+}
+
+/* Headings */
+h1, h2 {
+    color: #343a40; /* Dark gray */
+    font-weight: 600;
+}
+
+/* Table enhancements */
+table {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Add some hover effect on table rows */
+table tbody tr:hover {
+    background-color: #f1f3f5; /* Light hover color */
+    transition: background-color 0.2s ease-in-out;
+}
+
+/* Buttons spacing */
+button, .btn {
+    min-width: 80px;
+}
+
+/* Input field styling */
+input[type="text"].form-control {
+    border-radius: 6px;
+}
+
+/* Card for edit form */
+.card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Add task form spacing */
+form.d-flex {
+    gap: 8px;
+}
+
+/* Small margin under action buttons */
+td .btn {
+    margin-bottom: 4px;
+}
